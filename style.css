@@ -1,0 +1,19 @@
+body{
+    text-align: center;
+    background: 60px;
+}
+h1{
+    font-size: 60px;
+}
+p{
+    font-size: 25px;
+}
+img{
+    width: 250px;
+    height: 200px;
+    margin: 15px;
+}
+.gallery{
+    display: flex;
+    justify-content: center;
+}
